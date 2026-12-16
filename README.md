@@ -1,5 +1,3 @@
-# Task_06_Deep_Fake_Bonus
-
 # Bonus: Do Content Credentials (C2PA) Survive Re-encoding?
 
 **Synthetic-media disclosure:** The audio and video tested here are AI-generated (ElevenLabs audio; D-ID video driven by LOVO audio) and come from my main project: https://github.com/AmulyaWalimbe/Task_06_Deep_Fake . Any synthetic file in this folder has "AI_GENERATED" in its filename.
