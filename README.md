@@ -111,7 +111,7 @@ Re-encoded files played normally. The video shrank from about 10.5 MB to 6.5 MB 
 - I tested re-encoding only, not screen recording or social-platform upload.
 - I could not confirm why the website errored.
 
-## Screenshots (screenshots/ folder)
+## Screenshots
 c2pa_01_original_mp3.png, c2pa_02_original_mp4.png, c2pa_search_01_mp3_original_vs_reencoded.png, c2pa_search_02_mp4_original_vs_reencoded.png
 
 ---
