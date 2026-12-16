@@ -8,8 +8,8 @@
 
 | Bonus challenge | Status |
 |---|---|
-| Embed and verify content credentials (C2PA) | Done: tested whether credentials survive re-encoding (Bonus 1) |
-| Compare a synthesized voice to your own | Done (Bonus 2) |
+| Compare a synthesized voice to your own | Done (Bonus 1) |
+| Embed and verify content credentials (C2PA) | Done: tested whether credentials survive re-encoding (Bonus 2) |
 | Try a local open-source pipeline | Not attempted |
 | Try to defeat detection | Not attempted |
 
